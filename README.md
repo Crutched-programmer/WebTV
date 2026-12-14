@@ -39,11 +39,12 @@ Controls can be extended or remapped depending on your setup (e.g., Arduino HID 
 
 <h2>Use Case</h2>
 
-Originally built to repurpose an old Dell system, WebTV acts as:
+Originally built to repurpose an old computer and TV, WebTV acts as:
 - A smart TV interface<br>
 - A media launcher<br>
 - A local control dashboard<br>
 - A front-end for web apps and tools<br>
+- The most simple way to get smart Tv level features with an old computer and an old TV. 
 
  <h2>Setup</h2>
 - Clone or download the project<br>
